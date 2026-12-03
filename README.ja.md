@@ -6,7 +6,7 @@
 
 > **元に戻す**：実行したフォルダに `rename_log.json` が作られます。ウィンドウの**元に戻す**ボタンを押すか `python main.py ./books --undo` を実行すると、すべて元の名前に戻ります。
 
-![プレビュー表](docs/before_after.png)
+![プレビュー表](assets/before_after.png)
 
 ## ダウンロード
 

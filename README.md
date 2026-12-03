@@ -6,7 +6,7 @@
 
 > **되돌리기**: 실행한 폴더에 `rename_log.json`이 생깁니다. 창의 **되돌리기** 버튼을 누르거나 `python main.py ./books --undo`를 실행하면 전부 원래 이름으로 돌아갑니다.
 
-![미리보기 표](docs/before_after.png)
+![미리보기 표](assets/before_after.png)
 
 ## 다운로드
 

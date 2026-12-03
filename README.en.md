@@ -6,7 +6,7 @@ Reads the title and author embedded in EPUB and PDF files in a folder and rename
 
 > **Undo**: a `rename_log.json` is written to the folder you ran on. Press **Undo** in the window or run `python main.py ./books --undo` to restore every original name.
 
-![Preview table](docs/before_after.png)
+![Preview table](assets/before_after.png)
 
 ## Download
 

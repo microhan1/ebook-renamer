@@ -6,7 +6,7 @@
 
 > **撤销**：执行后会在该文件夹生成 `rename_log.json`。点击窗口中的**撤销**按钮，或运行 `python main.py ./books --undo`，即可全部恢复原文件名。
 
-![预览表](docs/before_after.png)
+![预览表](assets/before_after.png)
 
 ## 下载
 
